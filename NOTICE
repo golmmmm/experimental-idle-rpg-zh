@@ -46,7 +46,8 @@ Modified / 修改
   src/skills.js      added the missing import of get_total_skill_coefficient (upstream bug:
                      load() throws for saves with a leveled Medicine skill); translated skill
                      effect descriptions; level-up messages use the displayed skill name
-  src/traders.js     book purchase chances raised to 1 (gameplay tweak, not translation related)
+
+No gameplay, balance, drop-rate or trader-stock values differ from upstream.
 
 Line endings are normalized to LF.
 

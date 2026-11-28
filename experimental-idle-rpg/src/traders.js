@@ -307,12 +307,12 @@ class TradeItem {
 
             new TradeItem({item_name: "ABC for kids", count: [1], chance: 1}),
 			new TradeItem({item_name: "Ye olde dictionary", count: [1], chance: 1}),
-            new TradeItem({item_name: "Old combat manual", count: [1], chance: 1}),
-			new TradeItem({item_name: "Joy of Mining", count: [1], chance: 1}),
-			new TradeItem({item_name: "Joy of Woodcutting", count: [1], chance: 1}),
-			new TradeItem({item_name: "Power of Dreams", count: [1], chance: 1}),
-			new TradeItem({item_name: "Peak Literature", count: [1], chance: 1}),
-			new TradeItem({item_name: "Twist liek a snek", count: [1], chance: 1}),
+            new TradeItem({item_name: "Old combat manual", count: [1], chance: 0.5}),
+			new TradeItem({item_name: "Joy of Mining", count: [1], chance: 0.5}),
+			new TradeItem({item_name: "Joy of Woodcutting", count: [1], chance: 0.5}),
+			new TradeItem({item_name: "Power of Dreams", count: [1], chance: 0.5}),
+			new TradeItem({item_name: "Peak Literature", count: [1], chance: 0.1}),
+			new TradeItem({item_name: "Twist liek a snek", count: [1], chance: 0.7}),
             new TradeItem({item_name: "Glass phial", count: [5,10], chance: 1}),
     ];
  inventory_templates["Smith"] = 
