@@ -1,0 +1,64 @@
+AI-Localization — NOTICE
+========================
+
+This repository contains an unofficial localization (fan translation) of
+"Experimental Idle RPG".
+
+
+Original work / 原作
+--------------------
+  Title:    Experimental Idle RPG
+  Author:   GauTech
+  Source:   https://github.com/GauTech/experimental-idle-rpg
+  Version:  v0.4.4h
+  Upstream: commit e432dfa18e26cc2bb0923cddeff0cf9ea8f49f33 (2025-06-07)
+  License:  MIT — Copyright (c) 2025 GauTech
+
+The upstream LICENSE file is kept unmodified at experimental-idle-rpg/LICENSE
+and applies to this translation as well.
+
+
+Status / 状态
+-------------
+This is an unofficial fan translation. It is not affiliated with, endorsed by,
+or reviewed by the original author. No money is made from it.
+
+The original author may ask for this repository or any hosted build to be
+removed at any time, and it will be taken down promptly.
+
+本项目为非官方爱好者汉化，与原作者无隶属、背书或审核关系，不以盈利为目的。
+原作者若要求下架本仓库或其线上版本，将立即删除。
+
+
+Changes relative to upstream v0.4.4h / 相对上游的改动
+---------------------------------------------------
+Added / 新增（本地化相关）
+  zh-cn-dict.js      translation dictionary (~2,600 entries)
+  zh-cn.js           runtime translation layer (text nodes + title/placeholder/alt)
+  map-svg.js         inlined map.svg so the map renders over file://
+  dist/bundle.js     esbuild bundle of src/main.js as a classic script (file:// friendly)
+
+Modified / 修改
+  index.html         added <meta charset>; module -> classic script loading;
+                     translation script tags; map fallback to window.__MAP_SVG__
+  src/main.js        save key prefixed with "exprpg/" so it does not collide with other
+                     idle games sharing localStorage under file:// (with old-save migration)
+  src/skills.js      added the missing import of get_total_skill_coefficient (upstream bug:
+                     load() throws for saves with a leveled Medicine skill); translated skill
+                     effect descriptions; level-up messages use the displayed skill name
+  src/traders.js     book purchase chances raised to 1 (gameplay tweak, not translation related)
+
+Line endings are normalized to LF.
+
+
+Third-party assets / 第三方素材
+-------------------------------
+  Material Icons  — Apache License 2.0, Google
+  HackTimer       — MIT, Turuslan (https://github.com/turuslan/HackTimer)
+  Original credits for these are also kept in experimental-idle-rpg/help.html
+
+
+Contact / 联系
+--------------
+  Maintainer: golmmmm
+  Upstream:   https://github.com/GauTech/experimental-idle-rpg
