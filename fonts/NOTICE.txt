@@ -1,0 +1,7 @@
+Material Icons font (fonts/material-icons.woff2)
+================================================
+Source : material-icons npm package v1.13.12 (https://github.com/marella/material-icons),
+         originally published by Google as "Material Icons" (https://fonts.google.com/icons).
+License: Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+Note   : Self-hosted so the game does not need to reach fonts.googleapis.com / fonts.gstatic.com
+         at runtime (those hosts are not reachable from mainland China).
